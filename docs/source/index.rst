@@ -25,6 +25,7 @@
    electronics/loadoptocoupler/loadoptocoupler
    electronics/loadsolidstate/loadsolidstate
    electronics/loadbipolar/loadbipolar
+   electronics/loadmosfet/loadmosfet
    electronics/loadtemplate/loadtemplate
 
 .. toctree::

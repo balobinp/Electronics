@@ -5,15 +5,16 @@
 Я уже сделал следующие страниц:
 
 1. "Управление нагрузкой - ЭМ Реле". [loademrelay.rst](docs/source/electronics/loademrelay/loademrelay.rst)
-2. "Управление нагрузкой - Биполярный транзистор" [loadbipolar.rst](docs/source/electronics/loadbipolar/loadbipolar.rst)
 2. "Управление нагрузкой - Геркон" [loadloadreed.rst](docs/source/electronics/loadreed/loadreed.rst)
 3. "Управление нагрузкой - Оптопара" [loadloadreed.rst](docs/source/electronics/loadoptocoupler/loadoptocoupler.rst)
+2. "Управление нагрузкой - Биполярный транзистор" [loadbipolar.rst](docs/source/electronics/loadbipolar/loadbipolar.rst)
+3. "Управление нагрузкой - Твердотельное реле"  [loadsolidstate.rst](docs/source/electronics/loadsolidstate/loadsolidstate.rst)
 
-Следующая тема "Управление нагрузкой - Твердотельное реле"
+Следующая тема "Управление нагрузкой - MOSFET"
 Я подготовил шаблон:
-[loadsolidstate.rst](docs/source/electronics/loadsolidstate/loadsolidstate.rst)
+[loadmosfet.rst](docs/source/electronics/loadmosfet/loadmosfet.rst)
 
-Исследуемый элемент - Omron MOSFET Relay G3VM-351A.
+Исследуемый элемент - IRL3705N.
 
 Мне нужно чтобы ты заполнил контент этой страницы.
 Графики заполнить не надо. Я их сделаю по результатам измерений и добавлю позже.

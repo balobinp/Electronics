@@ -11,7 +11,7 @@
 .. toctree::
    :maxdepth: 2
    :numbered:
-   :caption: Электроника
+   :caption: Электронные компоненты
 
    electronics/capacitor/capacitor
    electronics/inductance/inductance
@@ -19,6 +19,12 @@
    electronics/bipolar/bipolar
    electronics/mosfet/mosfet
    electronics/comparator/comparator
+
+.. toctree::
+   :maxdepth: 2
+   :numbered:
+   :caption: Управление нагрузкой
+
    electronics/load/load
    electronics/loademrelay/loademrelay
    electronics/loadreed/loadreed

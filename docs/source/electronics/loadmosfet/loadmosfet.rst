@@ -1,7 +1,7 @@
 .. _rst_electronics_loadmosfet_loadmosfet:
 
-Управление нагрузкой - MOSFET
-=============================
+MOSFET
+======
 
 Цель и задачи
 -------------

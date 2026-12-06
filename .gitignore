@@ -3,3 +3,5 @@ docs/build/
 README.rst
 Jupyter*
 template.rst
+task*.md
+answer*.md

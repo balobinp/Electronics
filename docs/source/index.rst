@@ -32,7 +32,7 @@
    electronics/loadsolidstate/loadsolidstate
    electronics/loadbipolar/loadbipolar
    electronics/loadmosfet/loadmosfet
-   electronics/loadtemplate/loadtemplate
+   electronics/loaddrivermosfet/loaddrivermosfet
 
 .. toctree::
    :maxdepth: 2

@@ -9,10 +9,11 @@
 3. "Управление нагрузкой - Оптопара" [loadloadreed.rst](docs/source/electronics/loadoptocoupler/loadoptocoupler.rst)
 2. "Управление нагрузкой - Биполярный транзистор" [loadbipolar.rst](docs/source/electronics/loadbipolar/loadbipolar.rst)
 3. "Управление нагрузкой - Твердотельное реле"  [loadsolidstate.rst](docs/source/electronics/loadsolidstate/loadsolidstate.rst)
+4. "Управление нагрузкой - MOSFET"  [loadmosfet.rst](docs/source/electronics/loadmosfet/loadmosfet.rst)
 
-Следующая тема "Управление нагрузкой - MOSFET"
+Следующая тема "Управление нагрузкой - Драйвер MOSFET"
 Я подготовил шаблон:
-[loadmosfet.rst](docs/source/electronics/loadmosfet/loadmosfet.rst)
+[loaddrivermosfet.rst](docs/source/electronics/loaddrivermosfet/loaddrivermosfet.rst)
 
 Исследуемый элемент - IRL3705N.
 

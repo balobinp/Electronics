@@ -45,6 +45,14 @@
 .. toctree::
    :maxdepth: 2
    :numbered:
+   :caption: Коптер
+
+   copter/goal/goal
+   copter/motor/motor
+
+.. toctree::
+   :maxdepth: 2
+   :numbered:
    :caption: Оборудование
 
    equipment/hantek6254bd/hantek6254bd

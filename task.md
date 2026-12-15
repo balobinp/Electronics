@@ -10,15 +10,14 @@
 2. "Управление нагрузкой - Биполярный транзистор" [loadbipolar.rst](docs/source/electronics/loadbipolar/loadbipolar.rst)
 3. "Управление нагрузкой - Твердотельное реле"  [loadsolidstate.rst](docs/source/electronics/loadsolidstate/loadsolidstate.rst)
 4. "Управление нагрузкой - MOSFET"  [loadmosfet.rst](docs/source/electronics/loadmosfet/loadmosfet.rst)
+5. "Управление нагрузкой - Драйвер MOSFET" [loaddrivermosfet.rst](docs/source/electronics/loaddrivermosfet/loaddrivermosfet.rst)
 
-Следующая тема "Управление нагрузкой - Драйвер MOSFET"
-Я подготовил шаблон:
-[loaddrivermosfet.rst](docs/source/electronics/loaddrivermosfet/loaddrivermosfet.rst)
+Все запланированные работы сделаны.
 
-Исследуемый элемент - IRL3705N.
+Теперь нужно сделать страницу "Управление нагрузкой" [load.rst](docs/source/electronics/load/load.rst)
+где будет подведен итог по всем работам и сделаны обобщающие выводы.
 
-Мне нужно чтобы ты заполнил контент этой страницы.
-Графики заполнить не надо. Я их сделаю по результатам измерений и добавлю позже.
+Подготовь, пожалуйста, эту страницу.
 
 Если нужна дополнительная информация, спроси меня.
 

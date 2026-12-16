@@ -1,6 +1,6 @@
-Я делаю исследовательскую работу по теме "Управление нагрузкой".
+Я делаю исследовательскую работу по теме "Проект домашнего коптера".
 Идея работы описана на этой странице:
-[load.rst](docs/source/electronics/load/load.rst)
+[goal.rst](docs/source/copter/goal/goal.rst)
 
 Я уже сделал следующие страниц:
 
@@ -12,7 +12,8 @@
 4. "Управление нагрузкой - MOSFET"  [loadmosfet.rst](docs/source/electronics/loadmosfet/loadmosfet.rst)
 5. "Управление нагрузкой - Драйвер MOSFET" [loaddrivermosfet.rst](docs/source/electronics/loaddrivermosfet/loaddrivermosfet.rst)
 
-Все запланированные работы сделаны.
+Я подготовил страницу первой работы в рамках данного проекта:
+"Двигатель + ESC + микроконтроллер" [motor.rst](docs/source/copter/motor/motor.rst)
 
 Теперь нужно сделать страницу "Управление нагрузкой" [load.rst](docs/source/electronics/load/load.rst)
 где будет подведен итог по всем работам и сделаны обобщающие выводы.

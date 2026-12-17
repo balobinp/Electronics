@@ -39,9 +39,14 @@
   характеристики двигателя`_.
 * **ESC — Flash Hobby XSD7A**, один канал, 1–2S, 7 А длительно,
   BLHeli_S с поддержкой обычных управляющих импульсов 1–2 мс.
-  При закупке сверить маркировку, наличие этого режима и допустимую
-  амплитуду сигнала 3,3 В для конкретной ревизии. См. `описание Flash Hobby`_
-  и `руководство BLHeli_S`_.
+  Flash Hobby указывает длительность импульсов и модель микросхемы
+  EFM8BB21F16G, но не приводит пороги сигнального входа всего ESC.
+  В проекте ASAC FC регуляторы XSD7A работали напрямую от GPIO Raspberry Pi
+  Pico с логикой 3,3 В. Бренд и ревизия этих регуляторов не указаны.
+  Для XIAO подтвердить приём импульсов 3,3 В на конкретном экземпляре
+  Flash Hobby при питании 3,7 В. Проверка выполняется без пропеллера.
+  См. `описание Flash Hobby`_, `руководство BLHeli_S`_,
+  `проект ASAC FC`_ и `документацию Raspberry Pi Pico`_.
 * **Микроконтроллер — Seeed Studio XIAO ESP32C3**, одна плата
   21 × 17,8 мм с питанием по USB-C и логикой 3,3 В. Для сигнала можно
   использовать D1 (GPIO3). Доступна `сборка MicroPython для XIAO ESP32C3`_.
@@ -195,6 +200,8 @@ BETAFPV указывает для Freestyle 25000KV ток 3,86 А и стати
 .. _чертёж и характеристики двигателя: https://betafpv.com/products/0702-brushless-motors-2026?variant=43034588643462
 .. _описание Flash Hobby: https://www.ec21.com/product-details/Xsd-7a-Esc--11816151.html
 .. _руководство BLHeli_S: https://github.com/bitdump/BLHeli/blob/master/BLHeli_S%20SiLabs/BLHeli_S%20manual%20SiLabs%20Rev16.x.pdf
+.. _проект ASAC FC: https://github.com/victorhook/asac-fc#iteration-1
+.. _документацию Raspberry Pi Pico: https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf#page=19
 .. _сборка MicroPython для XIAO ESP32C3: https://micropython.org/download/SEEED_XIAO_ESP32C3/
 .. _характеристики платы: https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/
 .. _распиновку XIAO ESP32C3: https://www.seeedstudio.com/xiao-series-page/playground/pinout/?board=c3

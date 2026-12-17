@@ -48,7 +48,8 @@
    :caption: Коптер
 
    copter/goal/goal
-   copter/motor/motor
+   copter/motorbrushed/motorbrushed
+   copter/motorbrushless/motorbrushless
 
 .. toctree::
    :maxdepth: 2

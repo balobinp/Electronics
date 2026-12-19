@@ -327,7 +327,9 @@ MOSFET открывается, напряжение стока уменьшае�
 #. `Документация Microchip на TC4423/TC4424/TC4425`_
 #. `Документация Infineon на IRL3705N`_
 #. `Руководство TI по драйверам затвора`_
+#. `EasyEDA`_
 
+.. _EasyEDA: https://easyeda.com/
 .. _Документация Microchip на TC4423/TC4424/TC4425: https://ww1.microchip.com/downloads/cn/DeviceDoc/cn011759.pdf
 .. _Документация Infineon на IRL3705N: https://www.infineon.com/assets/row/public/documents/24/49/infineon-irl3705n-ds-en.pdf
 .. _Руководство TI по драйверам затвора: https://www.ti.com/lit/ml/slua618a/slua618a.pdf

@@ -17,6 +17,7 @@
    electronics/inductance/inductance
    electronics/diode/diode
    electronics/schottky/schottky
+   electronics/zener/zener
    electronics/bipolar/bipolar
    electronics/mosfet/mosfet
    electronics/comparator/comparator

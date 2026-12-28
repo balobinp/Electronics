@@ -21,6 +21,7 @@
    electronics/bipolar/bipolar
    electronics/mosfet/mosfet
    electronics/comparator/comparator
+   electronics/linearregulator/linearregulator
 
 .. toctree::
    :maxdepth: 2
